@@ -1,0 +1,763 @@
+{
+  "info": {
+    "_postman_id": "f4a8b057-94eb-40a2-84ba-6a02495430d6",
+    "name": "ProyectoSBD2",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "9886285"
+  },
+  "item": [
+    {
+      "name": "/POST Sincronizacion",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/sincronizacion",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "sincronizacion"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/POST Neo4j carga masiva",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/neo4j/carga-masiva",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "neo4j",
+            "carga-masiva"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/POST Neo4j limpiar grafo",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/neo4j/clear",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "neo4j",
+            "clear"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/GET Neo4j test conexion",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/neo4j/test-conection",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "neo4j",
+            "test-conection"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/GET Neo4j relaciones",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/neo4j/relaciones",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "neo4j",
+            "relaciones"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/GET productos",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/productos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "productos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/POST productos",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"codigocategoria\": 1,\n    \"nombre\": \"Audifonos pompompurin\",\n    \"descripcion\": \"audifonos con orejas de pompompurin\",\n    \"precio\": 19,\n    \"existencia\": 5,\n    \"especificaciones\": {\n        \"modelo\": \"M0361\",\n        \"garantia_meses\": 12,\n        \"origen\": \"China\",\n        \"material\": \"Plástico\",\n        \"conectividad\": \"Bluetooth\"\n    },\n    \"variantes\": [\n        {\n            \"codigo\": \"P0361-A\",\n            \"color\": \"Amarillo\",\n            \"atributos\": {\n                \"presentacion\": \"Estándar\"\n            }\n        },\n        {\n            \"codigo\": \"P0361-B\",\n            \"color\": \"Blanco\",\n            \"atributos\": {\n                \"presentacion\": \"Estándar\"\n            }\n        }\n    ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/productos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "productos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/PUT productos especificaciones",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/productos/361/especificaciones",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "productos",
+            "361",
+            "especificaciones"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"especificaciones\": {\n        \"modelo\": \"M0361\",\n        \"garantia_meses\": 24,\n        \"origen\": \"China\",\n        \"material\": \"Plástico\",\n        \"conectividad\": \"Bluetooth\"\n    },\n    \"variantes\": [\n        {\n            \"codigo\": \"P0361-A\",\n            \"color\": \"Amarillo\",\n            \"atributos\": {\n                \"presentacion\": \"Estándar\"\n            }\n        },\n        {\n            \"codigo\": \"P0361-R\",\n            \"color\": \"Rosado\",\n            \"atributos\": {\n                \"presentacion\": \"Edición especial\"\n            }\n        }\n    ]\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/PUT productos",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/productos/361",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "productos",
+            "361"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"precio\": 25.5,\n    \"existencia\": 10\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/GET clientes",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/clientes",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "clientes"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/POST clientes",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"nombre\": \"Sohany\",\n    \"apellido\": \"Lopex\",\n    \"telefono\": \"12344321\",\n    \"correo\":\"pruebaproyecto@gmail.com\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/clientes",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "clientes"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/PUT clientes",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"correo\": \"nuevo1273@ejemplo.com\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/clientes/1273",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "clientes",
+            "1273"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/GET pedido",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/pedidos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "pedidos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/POST pedido",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"codigocliente\": \"1501\",\n    \"codigoestadopedido\": \"1\",\n    \"fechapedido\": \"2025-03-04 13:59:00\",\n    \"total\":144\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/pedidos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "pedidos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/PUT pedido estado",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:3000/pedidos/1/estado",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "pedidos",
+            "1",
+            "estado"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"estado\": \"ENTREGADO\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/GET detallepedido",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/detallepedidos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "detallepedidos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/POST detallepedido",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"codigopedido\": \"6001\",\n    \"codigoproducto\": \"361\",\n    \"cantidad\": 1,\n    \"preciounitario\":144,\n    \"subtotal\": 144\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/detallepedidos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "detallepedidos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/GET pago",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/pagos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "pagos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/POST pagos",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"codigopedido\": \"6001\",\n    \"codigometodopago\": \"1\",\n    \"codigoestadopago\": 1,\n    \"fechapago\":\"2025-03-04 13:59:00\",\n    \"monto\": 144,\n    \"referencia\": \"REF0001\"\n}\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/pagos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "pagos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/GET mongo 1",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/mongo/consulta1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "mongo",
+            "consulta1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/GET mongo 2",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/mongo/consulta2",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "mongo",
+            "consulta2"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/GET mongo 3",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/mongo/consulta3",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "mongo",
+            "consulta3"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/GET mongo 4",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/mongo/consulta4",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "mongo",
+            "consulta4"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/GET mongo 5",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/mongo/consulta5?cliente_id=1273",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "mongo",
+            "consulta5"
+          ],
+          "query": [
+            {
+              "key": "cliente_id",
+              "value": "1273"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/GET mongo 6",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/mongo/consulta6",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "mongo",
+            "consulta6"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/GET mongo 7",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/mongo/consulta7",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "mongo",
+            "consulta7"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/GET mongo especificaciones por producto",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/mongo/especificaciones/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "mongo",
+            "especificaciones",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/GET neo4j 1",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/neo4j/clientes/1273/pedidos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "neo4j",
+            "clientes",
+            "1273",
+            "pedidos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/GET neo4j 2",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/neo4j/mas-vendidos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "neo4j",
+            "mas-vendidos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/GET neo4j 3",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/neo4j/Top5-recomendaciones/1273",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "neo4j",
+            "Top5-recomendaciones",
+            "1273"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/GET neo4j 4",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:3000/neo4j/clientes/1273/pedidos-pagos",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "neo4j",
+            "clientes",
+            "1273",
+            "pedidos-pagos"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "/POST Pedido completo",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"codigocliente\": 1501,\n  \"codigoestadopedido\": 1,\n  \"fechapedido\": \"2026-12-27\",\n  \"detalles\": [\n    {\n      \"codigoproducto\": 2,\n      \"cantidad\": 2,\n      \"preciounitario\": 150.00\n    },\n    {\n      \"codigoproducto\": 5,\n      \"cantidad\": 1,\n      \"preciounitario\": 325.50\n    }\n  ],\n  \"pago\": {\n    \"codigometodopago\": 1,\n    \"codigoestadopago\": 1,\n    \"fechapago\": \"2026-12-27\",\n    \"referencia\": \"REF100050\"\n  }\n}\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:3000/pedidos/completo",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "3000",
+          "path": [
+            "pedidos",
+            "completo"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+Levantar el contenedor
+
+docker-compose up -d
+
+Crear las tablas temporales
+
+docker exec -it ProyectoBD2 psql -U admin -d Proyecto -f /workspace/sql/Tablas.sql
+
+Crear las tablas 
+
+docker exec -it ProyectoBD2 psql -U admin -d Proyecto -f /workspace/sql/TablasNormalizadas.sql
+
+Crear el sp que translada info de las temporales al modelo
+
+docker exec -it ProyectoBD2 psql -U admin -d Proyecto -f /workspace/sql/sp_carga_tablas.sql
+
+Ejecución de el sh que hace el /copy y ejecuta el sp
+
+docker exec -it ProyectoBD2 bash -c "cd /workspace && ./carga_masiva.sh categorias.csv clientes.csv productos.csv pedidos.csv detalles_pedido.csv pagos.csv"
+
+Ejecución de el sh que hace el /copy y ejecuta el sp (windows - errores de saltos de linea )
+ docker exec -it ProyectoBD2 bash -c "cd /workspace && sed -i 's/\r$//' carga_masiva.sh && ./carga_masiva.sh categorias.csv clientes.csv productos.csv pedidos.csv detalles_pedido.csv pagos.csv"
+
+
+Ejecucion sh de mongo
+./carga_especificaciones.sh archivos_entrada/especificaciones_productos_mongodb.jsonl

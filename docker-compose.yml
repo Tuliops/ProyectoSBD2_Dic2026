@@ -1,0 +1,72 @@
+version: '3.8'
+
+services:
+  db_principal:
+    image: postgres:16-alpine
+    container_name: ProyectoBD2
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: grupo2
+      POSTGRES_DB: Proyecto
+      PGDATA: /var/lib/postgresql/data/pgdata
+    ports:
+      - "5432:5432"
+    volumes:
+      - db_data_principal:/var/lib/postgresql/data
+      - ./:/workspace 
+
+  db_mongo:
+    image: mongo:7
+    container_name: MongoProyectoBD2
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: grupo2
+    ports:
+      - "27017:27017"
+    volumes:
+      - db_data_mongo:/data/db
+      - ./mongo:/mongo
+
+  neo4j:
+    image: neo4j:5
+    container_name: proyecto_neo4j
+    restart: unless-stopped
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    environment:
+      NEO4J_AUTH: neo4j/Grupo2Dic2026*
+    volumes:
+      - neo4j_data:/data
+
+  api:
+    build: ./api
+    container_name: api_proyecto
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: 3000
+      PG_HOST: db_principal
+      PG_PORT: 5432
+      PG_USER: admin
+      PG_PASSWORD: grupo2
+      PG_DATABASE: Proyecto
+      MONGO_URI: mongodb://admin:grupo2@db_mongo:27017/?authSource=admin
+      MONGO_DB: proyecto
+      NEO4J_URI: bolt://neo4j:7687
+      NEO4J_USER: neo4j
+      NEO4J_PASSWORD: Grupo2Dic2026*
+    volumes:
+      - ./api:/app
+      - ./neo4j:/app/neo4j
+      - /app/node_modules
+    depends_on:
+      - db_principal
+      - db_mongo
+      - neo4j
+
+volumes:
+  db_data_principal:
+  db_data_mongo:
+  neo4j_data:

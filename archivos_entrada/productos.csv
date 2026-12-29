@@ -1,0 +1,361 @@
+producto_id,categoria_id,nombre,descripcion,precio,existencias,activo,fecha_creacion
+1,1,Smartphone 01,"Smartphone 01 de la categoría tecnología, modelo de demostración 001.",3380.32,134,true,2024-03-14 00:00:00
+2,1,Tableta 02,"Tableta 02 de la categoría tecnología, modelo de demostración 002.",2583.83,20,true,2024-11-12 00:00:00
+3,1,Reloj inteligente 03,"Reloj inteligente 03 de la categoría tecnología, modelo de demostración 003.",3882.14,109,true,2024-02-20 00:00:00
+4,1,Cámara digital 04,"Cámara digital 04 de la categoría tecnología, modelo de demostración 004.",5338.05,7,true,2024-02-07 00:00:00
+5,1,Lector electrónico 05,"Lector electrónico 05 de la categoría tecnología, modelo de demostración 005.",3640.20,114,true,2024-10-20 00:00:00
+6,1,Cargador inalámbrico 06,"Cargador inalámbrico 06 de la categoría tecnología, modelo de demostración 006.",1970.11,107,true,2024-04-01 00:00:00
+7,1,Smartphone 07,"Smartphone 07 de la categoría tecnología, modelo de demostración 007.",2865.13,144,true,2024-07-17 00:00:00
+8,1,Tableta 08,"Tableta 08 de la categoría tecnología, modelo de demostración 008.",3006.57,153,true,2024-05-18 00:00:00
+9,1,Reloj inteligente 09,"Reloj inteligente 09 de la categoría tecnología, modelo de demostración 009.",5484.46,179,true,2024-01-19 00:00:00
+10,1,Cámara digital 10,"Cámara digital 10 de la categoría tecnología, modelo de demostración 010.",3825.26,104,true,2024-05-18 00:00:00
+11,1,Lector electrónico 11,"Lector electrónico 11 de la categoría tecnología, modelo de demostración 011.",5456.74,70,true,2024-08-12 00:00:00
+12,1,Cargador inalámbrico 12,"Cargador inalámbrico 12 de la categoría tecnología, modelo de demostración 012.",1489.12,115,true,2024-07-31 00:00:00
+13,1,Smartphone 13,"Smartphone 13 de la categoría tecnología, modelo de demostración 013.",2425.50,160,true,2024-01-27 00:00:00
+14,1,Tableta 14,"Tableta 14 de la categoría tecnología, modelo de demostración 014.",1167.78,30,true,2024-02-29 00:00:00
+15,1,Reloj inteligente 15,"Reloj inteligente 15 de la categoría tecnología, modelo de demostración 015.",2515.77,12,true,2024-06-23 00:00:00
+16,1,Cámara digital 16,"Cámara digital 16 de la categoría tecnología, modelo de demostración 016.",3569.25,174,true,2024-08-22 00:00:00
+17,1,Lector electrónico 17,"Lector electrónico 17 de la categoría tecnología, modelo de demostración 017.",1377.30,92,false,2024-02-09 00:00:00
+18,1,Cargador inalámbrico 18,"Cargador inalámbrico 18 de la categoría tecnología, modelo de demostración 018.",5194.22,151,true,2024-03-16 00:00:00
+19,1,Smartphone 19,"Smartphone 19 de la categoría tecnología, modelo de demostración 019.",1084.26,170,true,2024-02-27 00:00:00
+20,1,Tableta 20,"Tableta 20 de la categoría tecnología, modelo de demostración 020.",2219.86,4,true,2024-09-08 00:00:00
+21,1,Reloj inteligente 21,"Reloj inteligente 21 de la categoría tecnología, modelo de demostración 021.",2830.11,38,true,2024-06-28 00:00:00
+22,1,Cámara digital 22,"Cámara digital 22 de la categoría tecnología, modelo de demostración 022.",3915.15,31,true,2024-09-18 00:00:00
+23,1,Lector electrónico 23,"Lector electrónico 23 de la categoría tecnología, modelo de demostración 023.",6379.39,1,true,2024-04-30 00:00:00
+24,1,Cargador inalámbrico 24,"Cargador inalámbrico 24 de la categoría tecnología, modelo de demostración 024.",3609.27,25,true,2024-02-18 00:00:00
+25,1,Smartphone 25,"Smartphone 25 de la categoría tecnología, modelo de demostración 025.",1369.58,70,true,2024-10-04 00:00:00
+26,1,Tableta 26,"Tableta 26 de la categoría tecnología, modelo de demostración 026.",1136.17,153,true,2024-04-06 00:00:00
+27,1,Reloj inteligente 27,"Reloj inteligente 27 de la categoría tecnología, modelo de demostración 027.",1661.79,11,false,2024-05-11 00:00:00
+28,1,Cámara digital 28,"Cámara digital 28 de la categoría tecnología, modelo de demostración 028.",1421.45,77,true,2024-09-06 00:00:00
+29,1,Lector electrónico 29,"Lector electrónico 29 de la categoría tecnología, modelo de demostración 029.",5467.34,99,true,2024-12-06 00:00:00
+30,1,Cargador inalámbrico 30,"Cargador inalámbrico 30 de la categoría tecnología, modelo de demostración 030.",5115.22,79,true,2024-06-03 00:00:00
+31,2,Teclado 01,"Teclado 01 de la categoría computación, modelo de demostración 031.",974.25,27,true,2024-08-01 00:00:00
+32,2,Mouse 02,"Mouse 02 de la categoría computación, modelo de demostración 032.",3377.22,92,true,2024-09-05 00:00:00
+33,2,Monitor 03,"Monitor 03 de la categoría computación, modelo de demostración 033.",1409.25,16,false,2024-08-22 00:00:00
+34,2,Memoria USB 04,"Memoria USB 04 de la categoría computación, modelo de demostración 034.",2378.95,55,true,2024-10-17 00:00:00
+35,2,Disco externo 05,"Disco externo 05 de la categoría computación, modelo de demostración 035.",1138.35,172,true,2024-11-03 00:00:00
+36,2,Base para laptop 06,"Base para laptop 06 de la categoría computación, modelo de demostración 036.",3352.72,36,true,2024-07-10 00:00:00
+37,2,Teclado 07,"Teclado 07 de la categoría computación, modelo de demostración 037.",4040.67,38,true,2024-12-26 00:00:00
+38,2,Mouse 08,"Mouse 08 de la categoría computación, modelo de demostración 038.",1957.68,41,true,2024-07-06 00:00:00
+39,2,Monitor 09,"Monitor 09 de la categoría computación, modelo de demostración 039.",1865.13,87,true,2024-06-28 00:00:00
+40,2,Memoria USB 10,"Memoria USB 10 de la categoría computación, modelo de demostración 040.",3870.39,161,true,2024-08-01 00:00:00
+41,2,Disco externo 11,"Disco externo 11 de la categoría computación, modelo de demostración 041.",707.93,80,true,2024-12-31 00:00:00
+42,2,Base para laptop 12,"Base para laptop 12 de la categoría computación, modelo de demostración 042.",3033.04,18,true,2024-06-23 00:00:00
+43,2,Teclado 13,"Teclado 13 de la categoría computación, modelo de demostración 043.",1143.09,90,true,2024-12-04 00:00:00
+44,2,Mouse 14,"Mouse 14 de la categoría computación, modelo de demostración 044.",2364.76,60,true,2024-03-28 00:00:00
+45,2,Monitor 15,"Monitor 15 de la categoría computación, modelo de demostración 045.",2759.41,99,true,2024-11-08 00:00:00
+46,2,Memoria USB 16,"Memoria USB 16 de la categoría computación, modelo de demostración 046.",2817.11,78,true,2024-04-29 00:00:00
+47,2,Disco externo 17,"Disco externo 17 de la categoría computación, modelo de demostración 047.",155.17,100,true,2024-11-19 00:00:00
+48,2,Base para laptop 18,"Base para laptop 18 de la categoría computación, modelo de demostración 048.",862.54,97,true,2024-09-18 00:00:00
+49,2,Teclado 19,"Teclado 19 de la categoría computación, modelo de demostración 049.",569.03,68,true,2024-07-04 00:00:00
+50,2,Mouse 20,"Mouse 20 de la categoría computación, modelo de demostración 050.",1695.34,116,true,2024-05-22 00:00:00
+51,2,Monitor 21,"Monitor 21 de la categoría computación, modelo de demostración 051.",3084.08,103,true,2024-01-17 00:00:00
+52,2,Memoria USB 22,"Memoria USB 22 de la categoría computación, modelo de demostración 052.",2005.03,105,true,2024-12-02 00:00:00
+53,2,Disco externo 23,"Disco externo 23 de la categoría computación, modelo de demostración 053.",2865.52,35,true,2024-06-19 00:00:00
+54,2,Base para laptop 24,"Base para laptop 24 de la categoría computación, modelo de demostración 054.",3953.40,91,true,2024-05-17 00:00:00
+55,2,Teclado 25,"Teclado 25 de la categoría computación, modelo de demostración 055.",2945.33,103,true,2024-04-22 00:00:00
+56,2,Mouse 26,"Mouse 26 de la categoría computación, modelo de demostración 056.",2146.31,160,true,2024-10-19 00:00:00
+57,2,Monitor 27,"Monitor 27 de la categoría computación, modelo de demostración 057.",1776.34,127,true,2024-03-06 00:00:00
+58,2,Memoria USB 28,"Memoria USB 28 de la categoría computación, modelo de demostración 058.",1214.85,63,true,2024-10-21 00:00:00
+59,2,Disco externo 29,"Disco externo 29 de la categoría computación, modelo de demostración 059.",2639.84,33,true,2024-03-08 00:00:00
+60,2,Base para laptop 30,"Base para laptop 30 de la categoría computación, modelo de demostración 060.",4041.97,130,true,2024-04-17 00:00:00
+61,3,Audífonos 01,"Audífonos 01 de la categoría audio, modelo de demostración 061.",145.41,89,true,2024-09-04 00:00:00
+62,3,Bocina portátil 02,"Bocina portátil 02 de la categoría audio, modelo de demostración 062.",2573.06,150,true,2024-10-26 00:00:00
+63,3,Micrófono 03,"Micrófono 03 de la categoría audio, modelo de demostración 063.",2075.95,39,true,2024-10-12 00:00:00
+64,3,Barra de sonido 04,"Barra de sonido 04 de la categoría audio, modelo de demostración 064.",2584.85,146,true,2024-09-23 00:00:00
+65,3,Interfaz de audio 05,"Interfaz de audio 05 de la categoría audio, modelo de demostración 065.",817.10,42,true,2024-11-27 00:00:00
+66,3,Auriculares deportivos 06,"Auriculares deportivos 06 de la categoría audio, modelo de demostración 066.",807.71,137,true,2024-01-21 00:00:00
+67,3,Audífonos 07,"Audífonos 07 de la categoría audio, modelo de demostración 067.",1661.85,87,true,2024-08-31 00:00:00
+68,3,Bocina portátil 08,"Bocina portátil 08 de la categoría audio, modelo de demostración 068.",118.79,24,true,2024-02-06 00:00:00
+69,3,Micrófono 09,"Micrófono 09 de la categoría audio, modelo de demostración 069.",812.36,175,true,2024-11-15 00:00:00
+70,3,Barra de sonido 10,"Barra de sonido 10 de la categoría audio, modelo de demostración 070.",1216.34,13,true,2024-08-06 00:00:00
+71,3,Interfaz de audio 11,"Interfaz de audio 11 de la categoría audio, modelo de demostración 071.",2001.57,82,false,2024-10-19 00:00:00
+72,3,Auriculares deportivos 12,"Auriculares deportivos 12 de la categoría audio, modelo de demostración 072.",2075.90,116,true,2024-08-27 00:00:00
+73,3,Audífonos 13,"Audífonos 13 de la categoría audio, modelo de demostración 073.",1414.05,22,true,2024-10-17 00:00:00
+74,3,Bocina portátil 14,"Bocina portátil 14 de la categoría audio, modelo de demostración 074.",1127.41,48,true,2024-09-04 00:00:00
+75,3,Micrófono 15,"Micrófono 15 de la categoría audio, modelo de demostración 075.",92.39,15,true,2024-01-31 00:00:00
+76,3,Barra de sonido 16,"Barra de sonido 16 de la categoría audio, modelo de demostración 076.",2193.39,24,true,2024-06-26 00:00:00
+77,3,Interfaz de audio 17,"Interfaz de audio 17 de la categoría audio, modelo de demostración 077.",1589.34,172,true,2024-06-23 00:00:00
+78,3,Auriculares deportivos 18,"Auriculares deportivos 18 de la categoría audio, modelo de demostración 078.",1634.55,128,true,2024-06-18 00:00:00
+79,3,Audífonos 19,"Audífonos 19 de la categoría audio, modelo de demostración 079.",924.52,117,true,2024-05-21 00:00:00
+80,3,Bocina portátil 20,"Bocina portátil 20 de la categoría audio, modelo de demostración 080.",1867.45,114,true,2024-11-18 00:00:00
+81,3,Micrófono 21,"Micrófono 21 de la categoría audio, modelo de demostración 081.",1292.13,150,true,2024-02-29 00:00:00
+82,3,Barra de sonido 22,"Barra de sonido 22 de la categoría audio, modelo de demostración 082.",149.59,153,true,2024-10-26 00:00:00
+83,3,Interfaz de audio 23,"Interfaz de audio 23 de la categoría audio, modelo de demostración 083.",682.85,40,true,2024-09-01 00:00:00
+84,3,Auriculares deportivos 24,"Auriculares deportivos 24 de la categoría audio, modelo de demostración 084.",2459.43,49,true,2024-06-20 00:00:00
+85,3,Audífonos 25,"Audífonos 25 de la categoría audio, modelo de demostración 085.",488.55,137,true,2024-02-29 00:00:00
+86,3,Bocina portátil 26,"Bocina portátil 26 de la categoría audio, modelo de demostración 086.",196.29,77,true,2024-04-02 00:00:00
+87,3,Micrófono 27,"Micrófono 27 de la categoría audio, modelo de demostración 087.",1932.71,128,true,2024-08-26 00:00:00
+88,3,Barra de sonido 28,"Barra de sonido 28 de la categoría audio, modelo de demostración 088.",2041.06,54,true,2024-09-19 00:00:00
+89,3,Interfaz de audio 29,"Interfaz de audio 29 de la categoría audio, modelo de demostración 089.",1401.93,176,true,2024-02-11 00:00:00
+90,3,Auriculares deportivos 30,"Auriculares deportivos 30 de la categoría audio, modelo de demostración 090.",1730.70,3,true,2024-04-28 00:00:00
+91,4,Lámpara 01,"Lámpara 01 de la categoría hogar, modelo de demostración 091.",593.95,101,true,2024-10-18 00:00:00
+92,4,Organizador 02,"Organizador 02 de la categoría hogar, modelo de demostración 092.",787.43,7,true,2024-02-22 00:00:00
+93,4,Ventilador 03,"Ventilador 03 de la categoría hogar, modelo de demostración 093.",1136.54,75,true,2024-08-11 00:00:00
+94,4,Reloj de pared 04,"Reloj de pared 04 de la categoría hogar, modelo de demostración 094.",1413.41,46,true,2024-10-31 00:00:00
+95,4,Almohada 05,"Almohada 05 de la categoría hogar, modelo de demostración 095.",768.67,1,true,2024-04-17 00:00:00
+96,4,Estante 06,"Estante 06 de la categoría hogar, modelo de demostración 096.",991.18,178,true,2024-05-14 00:00:00
+97,4,Lámpara 07,"Lámpara 07 de la categoría hogar, modelo de demostración 097.",597.84,119,true,2024-05-10 00:00:00
+98,4,Organizador 08,"Organizador 08 de la categoría hogar, modelo de demostración 098.",331.31,149,true,2024-12-20 00:00:00
+99,4,Ventilador 09,"Ventilador 09 de la categoría hogar, modelo de demostración 099.",127.21,22,true,2024-03-17 00:00:00
+100,4,Reloj de pared 10,"Reloj de pared 10 de la categoría hogar, modelo de demostración 100.",620.59,45,true,2024-05-14 00:00:00
+101,4,Almohada 11,"Almohada 11 de la categoría hogar, modelo de demostración 101.",568.62,21,true,2024-10-04 00:00:00
+102,4,Estante 12,"Estante 12 de la categoría hogar, modelo de demostración 102.",915.29,23,true,2024-10-04 00:00:00
+103,4,Lámpara 13,"Lámpara 13 de la categoría hogar, modelo de demostración 103.",851.38,50,true,2024-02-12 00:00:00
+104,4,Organizador 14,"Organizador 14 de la categoría hogar, modelo de demostración 104.",1018.22,140,true,2024-07-01 00:00:00
+105,4,Ventilador 15,"Ventilador 15 de la categoría hogar, modelo de demostración 105.",503.63,116,true,2024-01-05 00:00:00
+106,4,Reloj de pared 16,"Reloj de pared 16 de la categoría hogar, modelo de demostración 106.",1295.13,163,true,2024-12-23 00:00:00
+107,4,Almohada 17,"Almohada 17 de la categoría hogar, modelo de demostración 107.",964.78,36,true,2024-04-30 00:00:00
+108,4,Estante 18,"Estante 18 de la categoría hogar, modelo de demostración 108.",54.51,98,true,2024-06-16 00:00:00
+109,4,Lámpara 19,"Lámpara 19 de la categoría hogar, modelo de demostración 109.",435.39,164,true,2024-12-17 00:00:00
+110,4,Organizador 20,"Organizador 20 de la categoría hogar, modelo de demostración 110.",1091.17,18,true,2024-05-19 00:00:00
+111,4,Ventilador 21,"Ventilador 21 de la categoría hogar, modelo de demostración 111.",435.57,59,true,2024-09-16 00:00:00
+112,4,Reloj de pared 22,"Reloj de pared 22 de la categoría hogar, modelo de demostración 112.",1551.43,66,true,2024-01-10 00:00:00
+113,4,Almohada 23,"Almohada 23 de la categoría hogar, modelo de demostración 113.",714.03,138,true,2024-03-31 00:00:00
+114,4,Estante 24,"Estante 24 de la categoría hogar, modelo de demostración 114.",1556.72,61,true,2024-10-02 00:00:00
+115,4,Lámpara 25,"Lámpara 25 de la categoría hogar, modelo de demostración 115.",155.09,147,true,2024-12-21 00:00:00
+116,4,Organizador 26,"Organizador 26 de la categoría hogar, modelo de demostración 116.",50.41,42,true,2024-08-21 00:00:00
+117,4,Ventilador 27,"Ventilador 27 de la categoría hogar, modelo de demostración 117.",691.48,161,true,2024-07-15 00:00:00
+118,4,Reloj de pared 28,"Reloj de pared 28 de la categoría hogar, modelo de demostración 118.",1190.52,95,true,2024-11-20 00:00:00
+119,4,Almohada 29,"Almohada 29 de la categoría hogar, modelo de demostración 119.",267.80,176,true,2024-01-20 00:00:00
+120,4,Estante 30,"Estante 30 de la categoría hogar, modelo de demostración 120.",437.37,114,false,2024-08-28 00:00:00
+121,5,Licuadora 01,"Licuadora 01 de la categoría cocina, modelo de demostración 121.",649.61,101,true,2024-03-26 00:00:00
+122,5,Cafetera 02,"Cafetera 02 de la categoría cocina, modelo de demostración 122.",889.85,11,true,2024-02-22 00:00:00
+123,5,Sartén 03,"Sartén 03 de la categoría cocina, modelo de demostración 123.",2069.56,23,true,2024-03-26 00:00:00
+124,5,Hervidor eléctrico 04,"Hervidor eléctrico 04 de la categoría cocina, modelo de demostración 124.",2184.58,128,true,2024-06-27 00:00:00
+125,5,Juego de cuchillos 05,"Juego de cuchillos 05 de la categoría cocina, modelo de demostración 125.",1761.43,20,true,2024-01-01 00:00:00
+126,5,Tostadora 06,"Tostadora 06 de la categoría cocina, modelo de demostración 126.",130.89,74,true,2024-12-01 00:00:00
+127,5,Licuadora 07,"Licuadora 07 de la categoría cocina, modelo de demostración 127.",1909.82,166,true,2024-08-29 00:00:00
+128,5,Cafetera 08,"Cafetera 08 de la categoría cocina, modelo de demostración 128.",379.96,173,true,2024-12-24 00:00:00
+129,5,Sartén 09,"Sartén 09 de la categoría cocina, modelo de demostración 129.",627.25,71,true,2024-09-06 00:00:00
+130,5,Hervidor eléctrico 10,"Hervidor eléctrico 10 de la categoría cocina, modelo de demostración 130.",148.45,112,true,2024-11-16 00:00:00
+131,5,Juego de cuchillos 11,"Juego de cuchillos 11 de la categoría cocina, modelo de demostración 131.",537.10,47,true,2024-02-16 00:00:00
+132,5,Tostadora 12,"Tostadora 12 de la categoría cocina, modelo de demostración 132.",415.63,51,true,2024-01-15 00:00:00
+133,5,Licuadora 13,"Licuadora 13 de la categoría cocina, modelo de demostración 133.",1266.90,11,true,2024-10-14 00:00:00
+134,5,Cafetera 14,"Cafetera 14 de la categoría cocina, modelo de demostración 134.",2061.13,146,true,2024-09-21 00:00:00
+135,5,Sartén 15,"Sartén 15 de la categoría cocina, modelo de demostración 135.",256.11,137,true,2024-06-05 00:00:00
+136,5,Hervidor eléctrico 16,"Hervidor eléctrico 16 de la categoría cocina, modelo de demostración 136.",524.18,16,true,2024-12-19 00:00:00
+137,5,Juego de cuchillos 17,"Juego de cuchillos 17 de la categoría cocina, modelo de demostración 137.",2077.54,143,true,2024-05-06 00:00:00
+138,5,Tostadora 18,"Tostadora 18 de la categoría cocina, modelo de demostración 138.",972.96,170,true,2024-06-24 00:00:00
+139,5,Licuadora 19,"Licuadora 19 de la categoría cocina, modelo de demostración 139.",82.63,157,true,2024-04-03 00:00:00
+140,5,Cafetera 20,"Cafetera 20 de la categoría cocina, modelo de demostración 140.",357.27,63,false,2024-01-28 00:00:00
+141,5,Sartén 21,"Sartén 21 de la categoría cocina, modelo de demostración 141.",432.62,90,true,2024-01-18 00:00:00
+142,5,Hervidor eléctrico 22,"Hervidor eléctrico 22 de la categoría cocina, modelo de demostración 142.",2120.18,161,true,2024-07-31 00:00:00
+143,5,Juego de cuchillos 23,"Juego de cuchillos 23 de la categoría cocina, modelo de demostración 143.",1311.71,28,true,2024-07-21 00:00:00
+144,5,Tostadora 24,"Tostadora 24 de la categoría cocina, modelo de demostración 144.",2088.68,130,true,2024-03-28 00:00:00
+145,5,Licuadora 25,"Licuadora 25 de la categoría cocina, modelo de demostración 145.",951.69,13,true,2024-02-12 00:00:00
+146,5,Cafetera 26,"Cafetera 26 de la categoría cocina, modelo de demostración 146.",1795.74,127,true,2024-02-29 00:00:00
+147,5,Sartén 27,"Sartén 27 de la categoría cocina, modelo de demostración 147.",1685.17,4,true,2024-01-12 00:00:00
+148,5,Hervidor eléctrico 28,"Hervidor eléctrico 28 de la categoría cocina, modelo de demostración 148.",1757.78,151,true,2024-06-04 00:00:00
+149,5,Juego de cuchillos 29,"Juego de cuchillos 29 de la categoría cocina, modelo de demostración 149.",915.03,128,true,2024-09-20 00:00:00
+150,5,Tostadora 30,"Tostadora 30 de la categoría cocina, modelo de demostración 150.",539.88,158,true,2024-04-09 00:00:00
+151,6,Balón 01,"Balón 01 de la categoría deportes, modelo de demostración 151.",950.81,105,true,2024-09-02 00:00:00
+152,6,Mancuernas 02,"Mancuernas 02 de la categoría deportes, modelo de demostración 152.",753.56,141,true,2024-03-05 00:00:00
+153,6,Colchoneta 03,"Colchoneta 03 de la categoría deportes, modelo de demostración 153.",1007.56,26,true,2024-12-08 00:00:00
+154,6,Banda de resistencia 04,"Banda de resistencia 04 de la categoría deportes, modelo de demostración 154.",614.36,130,true,2024-06-20 00:00:00
+155,6,Botella deportiva 05,"Botella deportiva 05 de la categoría deportes, modelo de demostración 155.",740.36,0,true,2024-09-03 00:00:00
+156,6,Cuerda para saltar 06,"Cuerda para saltar 06 de la categoría deportes, modelo de demostración 156.",1001.80,121,true,2024-06-06 00:00:00
+157,6,Balón 07,"Balón 07 de la categoría deportes, modelo de demostración 157.",1486.69,142,true,2024-12-19 00:00:00
+158,6,Mancuernas 08,"Mancuernas 08 de la categoría deportes, modelo de demostración 158.",272.50,62,true,2024-11-25 00:00:00
+159,6,Colchoneta 09,"Colchoneta 09 de la categoría deportes, modelo de demostración 159.",1055.24,99,true,2024-03-02 00:00:00
+160,6,Banda de resistencia 10,"Banda de resistencia 10 de la categoría deportes, modelo de demostración 160.",1106.11,157,true,2024-06-13 00:00:00
+161,6,Botella deportiva 11,"Botella deportiva 11 de la categoría deportes, modelo de demostración 161.",1518.80,101,true,2024-07-05 00:00:00
+162,6,Cuerda para saltar 12,"Cuerda para saltar 12 de la categoría deportes, modelo de demostración 162.",1359.87,178,true,2024-11-15 00:00:00
+163,6,Balón 13,"Balón 13 de la categoría deportes, modelo de demostración 163.",352.40,113,true,2024-03-26 00:00:00
+164,6,Mancuernas 14,"Mancuernas 14 de la categoría deportes, modelo de demostración 164.",745.16,114,true,2024-11-01 00:00:00
+165,6,Colchoneta 15,"Colchoneta 15 de la categoría deportes, modelo de demostración 165.",1596.77,24,true,2024-09-28 00:00:00
+166,6,Banda de resistencia 16,"Banda de resistencia 16 de la categoría deportes, modelo de demostración 166.",971.59,86,true,2024-06-03 00:00:00
+167,6,Botella deportiva 17,"Botella deportiva 17 de la categoría deportes, modelo de demostración 167.",49.17,180,true,2024-03-03 00:00:00
+168,6,Cuerda para saltar 18,"Cuerda para saltar 18 de la categoría deportes, modelo de demostración 168.",1707.98,156,true,2024-10-26 00:00:00
+169,6,Balón 19,"Balón 19 de la categoría deportes, modelo de demostración 169.",604.29,160,true,2024-09-30 00:00:00
+170,6,Mancuernas 20,"Mancuernas 20 de la categoría deportes, modelo de demostración 170.",1460.65,51,true,2024-02-21 00:00:00
+171,6,Colchoneta 21,"Colchoneta 21 de la categoría deportes, modelo de demostración 171.",368.49,20,true,2024-02-28 00:00:00
+172,6,Banda de resistencia 22,"Banda de resistencia 22 de la categoría deportes, modelo de demostración 172.",872.89,63,true,2024-02-11 00:00:00
+173,6,Botella deportiva 23,"Botella deportiva 23 de la categoría deportes, modelo de demostración 173.",482.21,165,true,2024-10-10 00:00:00
+174,6,Cuerda para saltar 24,"Cuerda para saltar 24 de la categoría deportes, modelo de demostración 174.",1381.15,133,true,2024-12-29 00:00:00
+175,6,Balón 25,"Balón 25 de la categoría deportes, modelo de demostración 175.",434.93,170,true,2024-10-17 00:00:00
+176,6,Mancuernas 26,"Mancuernas 26 de la categoría deportes, modelo de demostración 176.",979.68,98,true,2024-03-26 00:00:00
+177,6,Colchoneta 27,"Colchoneta 27 de la categoría deportes, modelo de demostración 177.",1786.85,114,true,2024-02-19 00:00:00
+178,6,Banda de resistencia 28,"Banda de resistencia 28 de la categoría deportes, modelo de demostración 178.",976.28,120,true,2024-05-24 00:00:00
+179,6,Botella deportiva 29,"Botella deportiva 29 de la categoría deportes, modelo de demostración 179.",1209.51,98,true,2024-03-31 00:00:00
+180,6,Cuerda para saltar 30,"Cuerda para saltar 30 de la categoría deportes, modelo de demostración 180.",655.81,51,true,2024-08-19 00:00:00
+181,7,Mochila de excursión 01,"Mochila de excursión 01 de la categoría aire libre, modelo de demostración 181.",1007.84,78,true,2024-11-23 00:00:00
+182,7,Linterna 02,"Linterna 02 de la categoría aire libre, modelo de demostración 182.",1932.47,165,true,2024-01-31 00:00:00
+183,7,Carpa 03,"Carpa 03 de la categoría aire libre, modelo de demostración 183.",1396.95,15,true,2024-06-04 00:00:00
+184,7,Termo 04,"Termo 04 de la categoría aire libre, modelo de demostración 184.",487.82,48,true,2024-06-21 00:00:00
+185,7,Navaja multiusos 05,"Navaja multiusos 05 de la categoría aire libre, modelo de demostración 185.",328.99,165,true,2024-12-18 00:00:00
+186,7,Impermeable 06,"Impermeable 06 de la categoría aire libre, modelo de demostración 186.",1996.40,121,true,2024-12-20 00:00:00
+187,7,Mochila de excursión 07,"Mochila de excursión 07 de la categoría aire libre, modelo de demostración 187.",714.03,163,true,2024-06-05 00:00:00
+188,7,Linterna 08,"Linterna 08 de la categoría aire libre, modelo de demostración 188.",1423.86,158,true,2024-09-12 00:00:00
+189,7,Carpa 09,"Carpa 09 de la categoría aire libre, modelo de demostración 189.",1229.52,175,true,2024-12-11 00:00:00
+190,7,Termo 10,"Termo 10 de la categoría aire libre, modelo de demostración 190.",1872.67,42,true,2024-07-08 00:00:00
+191,7,Navaja multiusos 11,"Navaja multiusos 11 de la categoría aire libre, modelo de demostración 191.",225.60,93,true,2024-06-04 00:00:00
+192,7,Impermeable 12,"Impermeable 12 de la categoría aire libre, modelo de demostración 192.",1072.78,152,true,2024-08-07 00:00:00
+193,7,Mochila de excursión 13,"Mochila de excursión 13 de la categoría aire libre, modelo de demostración 193.",2000.61,9,true,2024-07-02 00:00:00
+194,7,Linterna 14,"Linterna 14 de la categoría aire libre, modelo de demostración 194.",1359.20,150,true,2024-09-02 00:00:00
+195,7,Carpa 15,"Carpa 15 de la categoría aire libre, modelo de demostración 195.",1909.38,9,true,2024-12-29 00:00:00
+196,7,Termo 16,"Termo 16 de la categoría aire libre, modelo de demostración 196.",1210.44,97,true,2024-05-07 00:00:00
+197,7,Navaja multiusos 17,"Navaja multiusos 17 de la categoría aire libre, modelo de demostración 197.",1920.58,130,true,2024-08-06 00:00:00
+198,7,Impermeable 18,"Impermeable 18 de la categoría aire libre, modelo de demostración 198.",232.68,20,true,2024-06-25 00:00:00
+199,7,Mochila de excursión 19,"Mochila de excursión 19 de la categoría aire libre, modelo de demostración 199.",947.80,67,true,2024-05-30 00:00:00
+200,7,Linterna 20,"Linterna 20 de la categoría aire libre, modelo de demostración 200.",1404.23,173,true,2024-06-07 00:00:00
+201,7,Carpa 21,"Carpa 21 de la categoría aire libre, modelo de demostración 201.",1571.17,110,true,2024-12-13 00:00:00
+202,7,Termo 22,"Termo 22 de la categoría aire libre, modelo de demostración 202.",1801.89,83,true,2024-07-08 00:00:00
+203,7,Navaja multiusos 23,"Navaja multiusos 23 de la categoría aire libre, modelo de demostración 203.",2337.72,104,true,2024-04-06 00:00:00
+204,7,Impermeable 24,"Impermeable 24 de la categoría aire libre, modelo de demostración 204.",937.14,117,true,2024-03-11 00:00:00
+205,7,Mochila de excursión 25,"Mochila de excursión 25 de la categoría aire libre, modelo de demostración 205.",1884.45,0,true,2024-10-11 00:00:00
+206,7,Linterna 26,"Linterna 26 de la categoría aire libre, modelo de demostración 206.",2268.40,92,true,2024-11-08 00:00:00
+207,7,Carpa 27,"Carpa 27 de la categoría aire libre, modelo de demostración 207.",949.70,59,true,2024-01-12 00:00:00
+208,7,Termo 28,"Termo 28 de la categoría aire libre, modelo de demostración 208.",1107.59,67,true,2024-07-02 00:00:00
+209,7,Navaja multiusos 29,"Navaja multiusos 29 de la categoría aire libre, modelo de demostración 209.",1454.02,58,true,2024-11-12 00:00:00
+210,7,Impermeable 30,"Impermeable 30 de la categoría aire libre, modelo de demostración 210.",1473.08,46,true,2024-04-07 00:00:00
+211,8,Novela 01,"Novela 01 de la categoría libros, modelo de demostración 211.",405.90,47,true,2024-07-11 00:00:00
+212,8,Libro de programación 02,"Libro de programación 02 de la categoría libros, modelo de demostración 212.",76.82,165,true,2024-12-31 00:00:00
+213,8,Libro de ciencia 03,"Libro de ciencia 03 de la categoría libros, modelo de demostración 213.",66.26,61,true,2024-01-01 00:00:00
+214,8,Libro de historia 04,"Libro de historia 04 de la categoría libros, modelo de demostración 214.",259.79,178,true,2024-01-30 00:00:00
+215,8,Libro de negocios 05,"Libro de negocios 05 de la categoría libros, modelo de demostración 215.",59.55,87,true,2024-11-21 00:00:00
+216,8,Libro de diseño 06,"Libro de diseño 06 de la categoría libros, modelo de demostración 216.",180.41,153,true,2024-09-04 00:00:00
+217,8,Novela 07,"Novela 07 de la categoría libros, modelo de demostración 217.",282.98,137,true,2024-04-13 00:00:00
+218,8,Libro de programación 08,"Libro de programación 08 de la categoría libros, modelo de demostración 218.",334.12,171,true,2024-11-30 00:00:00
+219,8,Libro de ciencia 09,"Libro de ciencia 09 de la categoría libros, modelo de demostración 219.",379.38,66,false,2024-12-27 00:00:00
+220,8,Libro de historia 10,"Libro de historia 10 de la categoría libros, modelo de demostración 220.",229.16,60,true,2024-01-28 00:00:00
+221,8,Libro de negocios 11,"Libro de negocios 11 de la categoría libros, modelo de demostración 221.",63.62,121,true,2024-08-22 00:00:00
+222,8,Libro de diseño 12,"Libro de diseño 12 de la categoría libros, modelo de demostración 222.",235.63,85,true,2024-01-22 00:00:00
+223,8,Novela 13,"Novela 13 de la categoría libros, modelo de demostración 223.",85.33,47,true,2024-02-23 00:00:00
+224,8,Libro de programación 14,"Libro de programación 14 de la categoría libros, modelo de demostración 224.",419.22,162,true,2024-04-16 00:00:00
+225,8,Libro de ciencia 15,"Libro de ciencia 15 de la categoría libros, modelo de demostración 225.",255.53,44,true,2024-10-02 00:00:00
+226,8,Libro de historia 16,"Libro de historia 16 de la categoría libros, modelo de demostración 226.",85.75,0,true,2024-11-09 00:00:00
+227,8,Libro de negocios 17,"Libro de negocios 17 de la categoría libros, modelo de demostración 227.",141.37,33,true,2024-04-26 00:00:00
+228,8,Libro de diseño 18,"Libro de diseño 18 de la categoría libros, modelo de demostración 228.",284.55,160,true,2024-07-07 00:00:00
+229,8,Novela 19,"Novela 19 de la categoría libros, modelo de demostración 229.",248.20,171,true,2024-01-16 00:00:00
+230,8,Libro de programación 20,"Libro de programación 20 de la categoría libros, modelo de demostración 230.",202.58,90,true,2024-04-06 00:00:00
+231,8,Libro de ciencia 21,"Libro de ciencia 21 de la categoría libros, modelo de demostración 231.",207.86,4,true,2024-12-24 00:00:00
+232,8,Libro de historia 22,"Libro de historia 22 de la categoría libros, modelo de demostración 232.",402.86,71,true,2024-10-25 00:00:00
+233,8,Libro de negocios 23,"Libro de negocios 23 de la categoría libros, modelo de demostración 233.",203.03,100,true,2024-10-12 00:00:00
+234,8,Libro de diseño 24,"Libro de diseño 24 de la categoría libros, modelo de demostración 234.",61.02,65,true,2024-10-23 00:00:00
+235,8,Novela 25,"Novela 25 de la categoría libros, modelo de demostración 235.",292.19,152,true,2024-01-31 00:00:00
+236,8,Libro de programación 26,"Libro de programación 26 de la categoría libros, modelo de demostración 236.",417.81,133,true,2024-07-24 00:00:00
+237,8,Libro de ciencia 27,"Libro de ciencia 27 de la categoría libros, modelo de demostración 237.",116.57,19,true,2024-12-02 00:00:00
+238,8,Libro de historia 28,"Libro de historia 28 de la categoría libros, modelo de demostración 238.",82.65,96,true,2024-08-27 00:00:00
+239,8,Libro de negocios 29,"Libro de negocios 29 de la categoría libros, modelo de demostración 239.",175.64,175,true,2024-05-03 00:00:00
+240,8,Libro de diseño 30,"Libro de diseño 30 de la categoría libros, modelo de demostración 240.",356.07,133,true,2024-01-29 00:00:00
+241,9,Cuaderno 01,"Cuaderno 01 de la categoría papelería, modelo de demostración 241.",214.33,33,true,2024-01-10 00:00:00
+242,9,Agenda 02,"Agenda 02 de la categoría papelería, modelo de demostración 242.",500.88,132,true,2024-03-21 00:00:00
+243,9,Marcadores 03,"Marcadores 03 de la categoría papelería, modelo de demostración 243.",178.77,141,true,2024-12-12 00:00:00
+244,9,Bolígrafo 04,"Bolígrafo 04 de la categoría papelería, modelo de demostración 244.",371.64,175,true,2024-01-29 00:00:00
+245,9,Calculadora 05,"Calculadora 05 de la categoría papelería, modelo de demostración 245.",215.21,55,true,2024-03-22 00:00:00
+246,9,Mochila escolar 06,"Mochila escolar 06 de la categoría papelería, modelo de demostración 246.",31.88,101,true,2024-03-25 00:00:00
+247,9,Cuaderno 07,"Cuaderno 07 de la categoría papelería, modelo de demostración 247.",493.65,160,true,2024-02-01 00:00:00
+248,9,Agenda 08,"Agenda 08 de la categoría papelería, modelo de demostración 248.",442.28,18,true,2024-02-21 00:00:00
+249,9,Marcadores 09,"Marcadores 09 de la categoría papelería, modelo de demostración 249.",93.78,65,true,2024-04-26 00:00:00
+250,9,Bolígrafo 10,"Bolígrafo 10 de la categoría papelería, modelo de demostración 250.",456.59,47,false,2024-11-10 00:00:00
+251,9,Calculadora 11,"Calculadora 11 de la categoría papelería, modelo de demostración 251.",127.72,31,true,2024-07-24 00:00:00
+252,9,Mochila escolar 12,"Mochila escolar 12 de la categoría papelería, modelo de demostración 252.",488.01,153,true,2024-09-04 00:00:00
+253,9,Cuaderno 13,"Cuaderno 13 de la categoría papelería, modelo de demostración 253.",451.02,161,true,2024-09-09 00:00:00
+254,9,Agenda 14,"Agenda 14 de la categoría papelería, modelo de demostración 254.",262.08,130,true,2024-10-19 00:00:00
+255,9,Marcadores 15,"Marcadores 15 de la categoría papelería, modelo de demostración 255.",106.94,94,true,2024-12-03 00:00:00
+256,9,Bolígrafo 16,"Bolígrafo 16 de la categoría papelería, modelo de demostración 256.",436.29,4,true,2024-01-31 00:00:00
+257,9,Calculadora 17,"Calculadora 17 de la categoría papelería, modelo de demostración 257.",376.76,98,true,2024-10-14 00:00:00
+258,9,Mochila escolar 18,"Mochila escolar 18 de la categoría papelería, modelo de demostración 258.",46.57,118,true,2024-12-09 00:00:00
+259,9,Cuaderno 19,"Cuaderno 19 de la categoría papelería, modelo de demostración 259.",521.99,7,true,2024-09-05 00:00:00
+260,9,Agenda 20,"Agenda 20 de la categoría papelería, modelo de demostración 260.",35.25,114,false,2024-05-23 00:00:00
+261,9,Marcadores 21,"Marcadores 21 de la categoría papelería, modelo de demostración 261.",222.32,92,true,2024-08-24 00:00:00
+262,9,Bolígrafo 22,"Bolígrafo 22 de la categoría papelería, modelo de demostración 262.",77.47,51,false,2024-05-22 00:00:00
+263,9,Calculadora 23,"Calculadora 23 de la categoría papelería, modelo de demostración 263.",603.80,138,true,2024-12-17 00:00:00
+264,9,Mochila escolar 24,"Mochila escolar 24 de la categoría papelería, modelo de demostración 264.",77.46,53,true,2024-08-27 00:00:00
+265,9,Cuaderno 25,"Cuaderno 25 de la categoría papelería, modelo de demostración 265.",26.00,72,true,2024-07-16 00:00:00
+266,9,Agenda 26,"Agenda 26 de la categoría papelería, modelo de demostración 266.",452.38,29,true,2024-11-10 00:00:00
+267,9,Marcadores 27,"Marcadores 27 de la categoría papelería, modelo de demostración 267.",290.95,90,true,2024-11-16 00:00:00
+268,9,Bolígrafo 28,"Bolígrafo 28 de la categoría papelería, modelo de demostración 268.",432.66,59,true,2024-01-27 00:00:00
+269,9,Calculadora 29,"Calculadora 29 de la categoría papelería, modelo de demostración 269.",45.27,114,true,2024-12-04 00:00:00
+270,9,Mochila escolar 30,"Mochila escolar 30 de la categoría papelería, modelo de demostración 270.",497.99,12,true,2024-04-01 00:00:00
+271,10,Camiseta 01,"Camiseta 01 de la categoría ropa, modelo de demostración 271.",199.28,110,true,2024-02-21 00:00:00
+272,10,Camisa 02,"Camisa 02 de la categoría ropa, modelo de demostración 272.",846.43,12,true,2024-06-07 00:00:00
+273,10,Pantalón 03,"Pantalón 03 de la categoría ropa, modelo de demostración 273.",868.68,88,true,2024-06-01 00:00:00
+274,10,Sudadera 04,"Sudadera 04 de la categoría ropa, modelo de demostración 274.",824.90,177,true,2024-12-11 00:00:00
+275,10,Chaqueta 05,"Chaqueta 05 de la categoría ropa, modelo de demostración 275.",1146.41,60,true,2024-02-11 00:00:00
+276,10,Gorra 06,"Gorra 06 de la categoría ropa, modelo de demostración 276.",309.58,97,true,2024-02-05 00:00:00
+277,10,Camiseta 07,"Camiseta 07 de la categoría ropa, modelo de demostración 277.",216.00,91,true,2024-12-11 00:00:00
+278,10,Camisa 08,"Camisa 08 de la categoría ropa, modelo de demostración 278.",690.49,166,true,2024-02-01 00:00:00
+279,10,Pantalón 09,"Pantalón 09 de la categoría ropa, modelo de demostración 279.",312.54,76,true,2024-05-18 00:00:00
+280,10,Sudadera 10,"Sudadera 10 de la categoría ropa, modelo de demostración 280.",854.40,139,true,2024-06-03 00:00:00
+281,10,Chaqueta 11,"Chaqueta 11 de la categoría ropa, modelo de demostración 281.",495.71,141,true,2024-01-19 00:00:00
+282,10,Gorra 12,"Gorra 12 de la categoría ropa, modelo de demostración 282.",1007.49,170,true,2024-12-13 00:00:00
+283,10,Camiseta 13,"Camiseta 13 de la categoría ropa, modelo de demostración 283.",814.10,91,true,2024-07-19 00:00:00
+284,10,Camisa 14,"Camisa 14 de la categoría ropa, modelo de demostración 284.",608.64,180,true,2024-10-25 00:00:00
+285,10,Pantalón 15,"Pantalón 15 de la categoría ropa, modelo de demostración 285.",1087.86,12,true,2024-03-27 00:00:00
+286,10,Sudadera 16,"Sudadera 16 de la categoría ropa, modelo de demostración 286.",1008.10,116,false,2024-05-15 00:00:00
+287,10,Chaqueta 17,"Chaqueta 17 de la categoría ropa, modelo de demostración 287.",627.60,170,true,2024-03-12 00:00:00
+288,10,Gorra 18,"Gorra 18 de la categoría ropa, modelo de demostración 288.",1070.79,43,true,2024-06-17 00:00:00
+289,10,Camiseta 19,"Camiseta 19 de la categoría ropa, modelo de demostración 289.",657.26,5,true,2024-01-11 00:00:00
+290,10,Camisa 20,"Camisa 20 de la categoría ropa, modelo de demostración 290.",593.40,48,true,2024-04-13 00:00:00
+291,10,Pantalón 21,"Pantalón 21 de la categoría ropa, modelo de demostración 291.",1130.31,169,true,2024-07-15 00:00:00
+292,10,Sudadera 22,"Sudadera 22 de la categoría ropa, modelo de demostración 292.",218.45,25,true,2024-04-19 00:00:00
+293,10,Chaqueta 23,"Chaqueta 23 de la categoría ropa, modelo de demostración 293.",690.56,73,false,2024-04-11 00:00:00
+294,10,Gorra 24,"Gorra 24 de la categoría ropa, modelo de demostración 294.",173.80,36,true,2024-08-02 00:00:00
+295,10,Camiseta 25,"Camiseta 25 de la categoría ropa, modelo de demostración 295.",397.02,0,true,2024-06-06 00:00:00
+296,10,Camisa 26,"Camisa 26 de la categoría ropa, modelo de demostración 296.",638.12,79,false,2024-02-07 00:00:00
+297,10,Pantalón 27,"Pantalón 27 de la categoría ropa, modelo de demostración 297.",1028.22,1,false,2024-04-28 00:00:00
+298,10,Sudadera 28,"Sudadera 28 de la categoría ropa, modelo de demostración 298.",299.31,55,true,2024-08-22 00:00:00
+299,10,Chaqueta 29,"Chaqueta 29 de la categoría ropa, modelo de demostración 299.",273.74,94,true,2024-09-24 00:00:00
+300,10,Gorra 30,"Gorra 30 de la categoría ropa, modelo de demostración 300.",1095.59,101,true,2024-12-06 00:00:00
+301,11,Tenis 01,"Tenis 01 de la categoría calzado, modelo de demostración 301.",1311.60,179,true,2024-09-18 00:00:00
+302,11,Zapatos casuales 02,"Zapatos casuales 02 de la categoría calzado, modelo de demostración 302.",250.54,58,true,2024-10-03 00:00:00
+303,11,Botas 03,"Botas 03 de la categoría calzado, modelo de demostración 303.",960.56,46,true,2024-03-28 00:00:00
+304,11,Sandalias 04,"Sandalias 04 de la categoría calzado, modelo de demostración 304.",1052.83,90,true,2024-12-05 00:00:00
+305,11,Calzado deportivo 05,"Calzado deportivo 05 de la categoría calzado, modelo de demostración 305.",1089.34,11,true,2024-11-05 00:00:00
+306,11,Pantuflas 06,"Pantuflas 06 de la categoría calzado, modelo de demostración 306.",323.25,41,true,2024-02-17 00:00:00
+307,11,Tenis 07,"Tenis 07 de la categoría calzado, modelo de demostración 307.",779.37,137,true,2024-09-23 00:00:00
+308,11,Zapatos casuales 08,"Zapatos casuales 08 de la categoría calzado, modelo de demostración 308.",485.60,21,true,2024-01-08 00:00:00
+309,11,Botas 09,"Botas 09 de la categoría calzado, modelo de demostración 309.",1525.16,156,true,2024-07-02 00:00:00
+310,11,Sandalias 10,"Sandalias 10 de la categoría calzado, modelo de demostración 310.",671.78,159,false,2024-04-28 00:00:00
+311,11,Calzado deportivo 11,"Calzado deportivo 11 de la categoría calzado, modelo de demostración 311.",1143.62,26,true,2024-02-10 00:00:00
+312,11,Pantuflas 12,"Pantuflas 12 de la categoría calzado, modelo de demostración 312.",1553.52,120,true,2024-08-23 00:00:00
+313,11,Tenis 13,"Tenis 13 de la categoría calzado, modelo de demostración 313.",1393.15,151,true,2024-09-09 00:00:00
+314,11,Zapatos casuales 14,"Zapatos casuales 14 de la categoría calzado, modelo de demostración 314.",1489.74,154,true,2024-01-03 00:00:00
+315,11,Botas 15,"Botas 15 de la categoría calzado, modelo de demostración 315.",1702.44,70,true,2024-06-02 00:00:00
+316,11,Sandalias 16,"Sandalias 16 de la categoría calzado, modelo de demostración 316.",1122.00,142,true,2024-01-03 00:00:00
+317,11,Calzado deportivo 17,"Calzado deportivo 17 de la categoría calzado, modelo de demostración 317.",257.22,2,true,2024-08-26 00:00:00
+318,11,Pantuflas 18,"Pantuflas 18 de la categoría calzado, modelo de demostración 318.",223.65,72,true,2024-06-10 00:00:00
+319,11,Tenis 19,"Tenis 19 de la categoría calzado, modelo de demostración 319.",1455.50,63,true,2024-08-29 00:00:00
+320,11,Zapatos casuales 20,"Zapatos casuales 20 de la categoría calzado, modelo de demostración 320.",1030.02,38,true,2024-07-11 00:00:00
+321,11,Botas 21,"Botas 21 de la categoría calzado, modelo de demostración 321.",1588.18,19,true,2024-01-28 00:00:00
+322,11,Sandalias 22,"Sandalias 22 de la categoría calzado, modelo de demostración 322.",271.58,36,true,2024-11-27 00:00:00
+323,11,Calzado deportivo 23,"Calzado deportivo 23 de la categoría calzado, modelo de demostración 323.",1446.68,2,true,2024-05-25 00:00:00
+324,11,Pantuflas 24,"Pantuflas 24 de la categoría calzado, modelo de demostración 324.",834.13,11,true,2024-09-10 00:00:00
+325,11,Tenis 25,"Tenis 25 de la categoría calzado, modelo de demostración 325.",961.69,92,true,2024-05-23 00:00:00
+326,11,Zapatos casuales 26,"Zapatos casuales 26 de la categoría calzado, modelo de demostración 326.",1235.89,138,true,2024-11-07 00:00:00
+327,11,Botas 27,"Botas 27 de la categoría calzado, modelo de demostración 327.",542.27,125,true,2024-10-26 00:00:00
+328,11,Sandalias 28,"Sandalias 28 de la categoría calzado, modelo de demostración 328.",1220.55,19,true,2024-08-13 00:00:00
+329,11,Calzado deportivo 29,"Calzado deportivo 29 de la categoría calzado, modelo de demostración 329.",304.61,44,true,2024-08-15 00:00:00
+330,11,Pantuflas 30,"Pantuflas 30 de la categoría calzado, modelo de demostración 330.",1187.50,27,true,2024-04-12 00:00:00
+331,12,Rasuradora eléctrica 01,"Rasuradora eléctrica 01 de la categoría cuidado personal, modelo de demostración 331.",306.90,11,true,2024-10-25 00:00:00
+332,12,Secadora de cabello 02,"Secadora de cabello 02 de la categoría cuidado personal, modelo de demostración 332.",1604.19,33,true,2024-01-19 00:00:00
+333,12,Cepillo eléctrico 03,"Cepillo eléctrico 03 de la categoría cuidado personal, modelo de demostración 333.",556.10,130,true,2024-11-18 00:00:00
+334,12,Set de cuidado facial 04,"Set de cuidado facial 04 de la categoría cuidado personal, modelo de demostración 334.",739.21,9,true,2024-11-12 00:00:00
+335,12,Masajeador 05,"Masajeador 05 de la categoría cuidado personal, modelo de demostración 335.",1187.59,97,true,2024-01-20 00:00:00
+336,12,Báscula digital 06,"Báscula digital 06 de la categoría cuidado personal, modelo de demostración 336.",1671.63,98,true,2024-09-01 00:00:00
+337,12,Rasuradora eléctrica 07,"Rasuradora eléctrica 07 de la categoría cuidado personal, modelo de demostración 337.",692.26,59,true,2024-09-19 00:00:00
+338,12,Secadora de cabello 08,"Secadora de cabello 08 de la categoría cuidado personal, modelo de demostración 338.",1129.53,65,true,2024-03-28 00:00:00
+339,12,Cepillo eléctrico 09,"Cepillo eléctrico 09 de la categoría cuidado personal, modelo de demostración 339.",1745.14,27,true,2024-02-24 00:00:00
+340,12,Set de cuidado facial 10,"Set de cuidado facial 10 de la categoría cuidado personal, modelo de demostración 340.",829.85,130,true,2024-04-02 00:00:00
+341,12,Masajeador 11,"Masajeador 11 de la categoría cuidado personal, modelo de demostración 341.",699.86,13,true,2024-08-27 00:00:00
+342,12,Báscula digital 12,"Báscula digital 12 de la categoría cuidado personal, modelo de demostración 342.",1238.71,8,true,2024-03-19 00:00:00
+343,12,Rasuradora eléctrica 13,"Rasuradora eléctrica 13 de la categoría cuidado personal, modelo de demostración 343.",506.21,87,true,2024-08-12 00:00:00
+344,12,Secadora de cabello 14,"Secadora de cabello 14 de la categoría cuidado personal, modelo de demostración 344.",584.06,118,true,2024-05-13 00:00:00
+345,12,Cepillo eléctrico 15,"Cepillo eléctrico 15 de la categoría cuidado personal, modelo de demostración 345.",1801.49,142,true,2024-06-29 00:00:00
+346,12,Set de cuidado facial 16,"Set de cuidado facial 16 de la categoría cuidado personal, modelo de demostración 346.",661.47,162,true,2024-10-28 00:00:00
+347,12,Masajeador 17,"Masajeador 17 de la categoría cuidado personal, modelo de demostración 347.",1303.56,23,true,2024-01-06 00:00:00
+348,12,Báscula digital 18,"Báscula digital 18 de la categoría cuidado personal, modelo de demostración 348.",1500.66,156,true,2024-10-13 00:00:00
+349,12,Rasuradora eléctrica 19,"Rasuradora eléctrica 19 de la categoría cuidado personal, modelo de demostración 349.",415.49,7,true,2024-10-04 00:00:00
+350,12,Secadora de cabello 20,"Secadora de cabello 20 de la categoría cuidado personal, modelo de demostración 350.",1224.73,72,true,2024-05-19 00:00:00
+351,12,Cepillo eléctrico 21,"Cepillo eléctrico 21 de la categoría cuidado personal, modelo de demostración 351.",877.01,53,true,2024-06-09 00:00:00
+352,12,Set de cuidado facial 22,"Set de cuidado facial 22 de la categoría cuidado personal, modelo de demostración 352.",122.20,14,true,2024-04-03 00:00:00
+353,12,Masajeador 23,"Masajeador 23 de la categoría cuidado personal, modelo de demostración 353.",293.49,86,true,2024-09-20 00:00:00
+354,12,Báscula digital 24,"Báscula digital 24 de la categoría cuidado personal, modelo de demostración 354.",144.11,136,true,2024-03-30 00:00:00
+355,12,Rasuradora eléctrica 25,"Rasuradora eléctrica 25 de la categoría cuidado personal, modelo de demostración 355.",797.30,84,true,2024-01-22 00:00:00
+356,12,Secadora de cabello 26,"Secadora de cabello 26 de la categoría cuidado personal, modelo de demostración 356.",1123.49,90,true,2024-04-20 00:00:00
+357,12,Cepillo eléctrico 27,"Cepillo eléctrico 27 de la categoría cuidado personal, modelo de demostración 357.",763.95,120,true,2024-02-16 00:00:00
+358,12,Set de cuidado facial 28,"Set de cuidado facial 28 de la categoría cuidado personal, modelo de demostración 358.",1285.11,31,true,2024-07-23 00:00:00
+359,12,Masajeador 29,"Masajeador 29 de la categoría cuidado personal, modelo de demostración 359.",630.16,48,true,2024-10-01 00:00:00
+360,12,Báscula digital 30,"Báscula digital 30 de la categoría cuidado personal, modelo de demostración 360.",1606.19,94,true,2024-06-18 00:00:00

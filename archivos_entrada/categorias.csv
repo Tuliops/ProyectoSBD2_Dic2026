@@ -1,0 +1,13 @@
+categoria_id,nombre,descripcion,activa
+1,Tecnología,Dispositivos electrónicos de uso personal.,true
+2,Computación,Equipos y accesorios para computación.,true
+3,Audio,"Audífonos, bocinas y accesorios de audio.",true
+4,Hogar,Artículos de organización y uso doméstico.,true
+5,Cocina,Utensilios y pequeños electrodomésticos de cocina.,true
+6,Deportes,Equipo y accesorios para actividad física.,true
+7,Aire libre,Artículos para excursiones y actividades al aire libre.,true
+8,Libros,Libros de distintos temas y géneros.,true
+9,Papelería,Materiales y accesorios de estudio y oficina.,true
+10,Ropa,Prendas de vestir.,true
+11,Calzado,Calzado para distintas actividades.,true
+12,Cuidado personal,Productos y dispositivos de cuidado personal.,true

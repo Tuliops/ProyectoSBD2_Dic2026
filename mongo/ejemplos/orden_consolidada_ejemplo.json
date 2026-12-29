@@ -1,0 +1,28 @@
+
+{
+  "pedido_id": 1,
+  "fecha_pedido": { "$date": "2025-03-04T13:59:00Z" },
+  "estado": "ENVIADO",
+  "total": 11133.85,
+  "cliente": {
+    "cliente_id": 1273,
+    "nombre": "Paola",
+    "apellido": "García Ramos",
+    "correo": "cliente1273@ejemplo.com",
+    "telefono": "50250424765"
+  },
+  "productos": [
+    { "producto_id": 30, "nombre": "Cargador inalámbrico 30", "categoria": "Tecnología",
+      "cantidad": 1, "precio_unitario": 4880.71, "subtotal": 4880.71 },
+    { "producto_id": 48, "nombre": "Base para laptop 18", "categoria": "Computación",
+      "cantidad": 1, "precio_unitario": 862.26, "subtotal": 862.26 },
+    { "producto_id": 53, "nombre": "Disco externo 23", "categoria": "Computación",
+      "cantidad": 2, "precio_unitario": 2695.44, "subtotal": 5390.88 }
+  ],
+  "pagos": [
+    { "pago_id": 1, "fecha_pago": { "$date": "2025-03-04T17:23:00Z" },
+      "metodo_pago": "TARJETA", "estado": "APROBADO",
+      "monto": 11133.85, "referencia": "PAG-0000001" }
+  ],
+  "fecha_sincronizacion": { "$date": "2026-12-20T10:00:00Z" }
+}
